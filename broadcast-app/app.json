@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Vox Broadcast",
+    "slug": "vox-broadcast",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#5B55E7"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#5B55E7"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

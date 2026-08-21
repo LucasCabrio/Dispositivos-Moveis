@@ -1,0 +1,46 @@
+export const broadcasts = [
+  {
+    id: 'vip',
+    name: 'Clientes VIP',
+    subtitle: 'Novidades e acesso antecipado',
+    members: 248,
+    initials: 'CV',
+    color: '#675FE8',
+    lastMessage: 'A coleção de inverno já chegou ✨',
+    time: '10:42',
+    delivered: 241,
+    opened: 198,
+  },
+  {
+    id: 'sales',
+    name: 'Equipe de vendas',
+    subtitle: 'Avisos rápidos e metas da equipe',
+    members: 18,
+    initials: 'EV',
+    color: '#F0A04B',
+    lastMessage: 'Reunião de alinhamento às 16h.',
+    time: 'Ontem',
+    delivered: 18,
+    opened: 16,
+  },
+  {
+    id: 'news',
+    name: 'Novidades da semana',
+    subtitle: 'Resumo semanal da comunidade',
+    members: 1204,
+    initials: 'NS',
+    color: '#20AF91',
+    lastMessage: 'Confira tudo que rolou esta semana.',
+    time: 'Ter',
+    delivered: 1186,
+    opened: 904,
+  },
+];
+
+export const chats = [
+  { id: '1', name: 'Marina Costa', message: 'Perfeito, muito obrigada!', time: '11:06', unread: 2, initials: 'MC', color: '#E67EA4', online: true },
+  { id: '2', name: 'Time de Produto', message: 'Leo: Enviei a nova apresentação.', time: '10:21', unread: 5, initials: 'TP', color: '#57A7E5' },
+  { id: '3', name: 'Rafael Mendes', message: '▶  Áudio · 0:36', time: '09:48', initials: 'RM', color: '#E3A04A' },
+  { id: '4', name: 'Ana Beatriz', message: 'Nos vemos amanhã 👋', time: 'Ontem', initials: 'AB', color: '#8B7BEF' },
+  { id: '5', name: 'Gabriel Souza', message: 'O arquivo ficou ótimo.', time: 'Seg', initials: 'GS', color: '#38A98C' },
+];
