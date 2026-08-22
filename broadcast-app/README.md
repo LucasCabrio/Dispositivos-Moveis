@@ -1,6 +1,8 @@
 # Vox Broadcast
 
-Protótipo de interface mobile para mensagens e listas de transmissão, feito com Expo e React Native.
+Protótipo acadêmico de chat no modelo broadcast, feito com Expo e React Native.
+
+O usuário escreve uma mensagem uma única vez, seleciona listas ou contatos avulsos e o app registra a mesma mensagem em conversas individuais, sem expor os demais destinatários. Todos os dados são locais e persistidos com AsyncStorage.
 
 ## Executar
 
@@ -9,4 +11,4 @@ npm install
 npm start
 ```
 
-O projeto contém dados locais de demonstração e não envia mensagens reais.
+O envio, as entregas e as aberturas são simulações locais para demonstração no Expo Go.
